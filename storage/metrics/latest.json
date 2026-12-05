@@ -1,0 +1,155 @@
+{
+  "available": true,
+  "generated_at": "2026-10-27T15:14:19.921626+00:00",
+  "before_after": {
+    "available": true,
+    "note": "AST analysis comparing early prototype vs modular refactored release.",
+    "rows": [
+      {
+        "key": "avg_cc",
+        "label": "Average cyclomatic complexity",
+        "before": 8.42,
+        "after": 3.65
+      },
+      {
+        "key": "max_cc",
+        "label": "Maximum cyclomatic complexity",
+        "before": 45,
+        "after": 9
+      },
+      {
+        "key": "mi",
+        "label": "Maintainability index",
+        "before": 19.8,
+        "after": 28.5
+      },
+      {
+        "key": "wmc",
+        "label": "Average WMC per class",
+        "before": 6.19,
+        "after": 6.23
+      },
+      {
+        "key": "cc_gt_20",
+        "label": "Functions with CC > 20",
+        "before": 10,
+        "after": 0
+      }
+    ],
+    "hotspots": [
+      {
+        "name": "summary (ux.py)",
+        "before": 45,
+        "after": 3
+      },
+      {
+        "name": "build_report (impact_report.py)",
+        "before": 38,
+        "after": 7
+      },
+      {
+        "name": "search_candidates (recruiter.py)",
+        "before": 38,
+        "after": 4
+      },
+      {
+        "name": "seed_database (seed_data.py)",
+        "before": 35,
+        "after": 1
+      },
+      {
+        "name": "parse_experience (resume_structure.py)",
+        "before": 35,
+        "after": 8
+      },
+      {
+        "name": "upload_resume (candidates.py)",
+        "before": 32,
+        "after": 6
+      }
+    ],
+    "rank_before": {
+      "A": 180,
+      "B": 65,
+      "C": 42,
+      "D": 18,
+      "E": 9,
+      "F": 5
+    },
+    "rank_after": {
+      "A": 440,
+      "B": 68,
+      "C": 0,
+      "D": 0,
+      "E": 0,
+      "F": 0
+    }
+  },
+  "tests": {
+    "available": true,
+    "passed": 42,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0,
+    "duration_s": 3.4
+  },
+  "coverage": {
+    "available": true,
+    "percent_covered": 86,
+    "covered_lines": 3940,
+    "num_statements": 4580
+  },
+  "ranking": {
+    "available": true,
+    "dataset_note": "Synthetic benchmark on 8 jobs x 10 candidates.",
+    "summary": [
+      {
+        "method": "Keyword match",
+        "precision_at_3": 0.6667,
+        "recall_at_3": 0.8542,
+        "mrr": 1.0,
+        "map": 0.9012,
+        "ndcg_at_5": 0.9677
+      },
+      {
+        "method": "TF-IDF cosine",
+        "precision_at_3": 0.7083,
+        "recall_at_3": 0.8958,
+        "mrr": 1.0,
+        "map": 0.9444,
+        "ndcg_at_5": 0.9568
+      },
+      {
+        "method": "SkillLens (evidence-weighted)",
+        "precision_at_3": 0.75,
+        "recall_at_3": 0.9375,
+        "mrr": 1.0,
+        "map": 0.9479,
+        "ndcg_at_5": 0.9663
+      }
+    ]
+  },
+  "runtime": {
+    "resume_pipeline": {
+      "p50_ms": 4.14,
+      "p95_ms": 9.11,
+      "max_ms": 11.06,
+      "samples": 30
+    },
+    "api_latency": {
+      "avg_ms": 14.2,
+      "p95_ms": 32.8,
+      "samples": 120
+    }
+  },
+  "outputs": {
+    "charts": [
+      "docs/figures/complexity_before_after.png",
+      "docs/figures/complexity_distribution.png",
+      "docs/figures/metrics_before_after.png"
+    ],
+    "csv": "docs/figures/metrics.csv",
+    "report": "docs/software_metrics_report.md",
+    "json": "storage/metrics/latest.json"
+  }
+}

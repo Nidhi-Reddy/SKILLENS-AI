@@ -1,0 +1,512 @@
+﻿backend\algorithms\academy\academy_engine.py:111:141: E501 line too long (156 > 140 characters)
+backend\algorithms\academy\academy_engine.py:158:9: E741 ambiguous variable name 'l'
+backend\algorithms\academy\academy_engine.py:164:141: E501 line too long (162 > 140 characters)
+backend\algorithms\academy\academy_engine.py:184:141: E501 line too long (152 > 140 characters)
+backend\algorithms\academy\academy_engine.py:193:51: E127 continuation line over-indented for visual indent
+backend\algorithms\academy\academy_engine.py:198:141: E501 line too long (161 > 140 characters)
+backend\algorithms\academy\academy_engine.py:204:26: E741 ambiguous variable name 'l'
+backend\algorithms\academy\academy_engine.py:221:141: E501 line too long (144 > 140 characters)
+backend\algorithms\academy\academy_engine.py:238:141: E501 line too long (152 > 140 characters)
+backend\algorithms\academy\academy_engine.py:240:141: E501 line too long (141 > 140 characters)
+backend\algorithms\academy\academy_engine.py:255:141: E501 line too long (169 > 140 characters)
+backend\algorithms\academy\academy_engine.py:256:141: E501 line too long (183 > 140 characters)
+backend\algorithms\academy\academy_engine.py:264:141: E501 line too long (158 > 140 characters)
+backend\algorithms\academy\academy_engine.py:270:141: E501 line too long (172 > 140 characters)
+backend\algorithms\academy\question_bank.py:16:141: E501 line too long (158 > 140 characters)
+backend\algorithms\academy\question_bank.py:17:141: E501 line too long (168 > 140 characters)
+backend\algorithms\academy\question_bank.py:18:141: E501 line too long (169 > 140 characters)
+backend\algorithms\academy\question_bank.py:19:141: E501 line too long (257 > 140 characters)
+backend\algorithms\academy\question_bank.py:20:141: E501 line too long (187 > 140 characters)
+backend\algorithms\academy\question_bank.py:21:141: E501 line too long (194 > 140 characters)
+backend\algorithms\academy\question_bank.py:22:141: E501 line too long (302 > 140 characters)
+backend\algorithms\academy\question_bank.py:23:141: E501 line too long (281 > 140 characters)
+backend\algorithms\academy\question_bank.py:24:141: E501 line too long (227 > 140 characters)
+backend\algorithms\academy\question_bank.py:27:141: E501 line too long (141 > 140 characters)
+backend\algorithms\academy\question_bank.py:28:141: E501 line too long (236 > 140 characters)
+backend\algorithms\academy\question_bank.py:30:141: E501 line too long (330 > 140 characters)
+backend\algorithms\academy\question_bank.py:31:141: E501 line too long (153 > 140 characters)
+backend\algorithms\academy\question_bank.py:32:141: E501 line too long (194 > 140 characters)
+backend\algorithms\academy\question_bank.py:33:141: E501 line too long (249 > 140 characters)
+backend\algorithms\academy\question_bank.py:34:141: E501 line too long (230 > 140 characters)
+backend\algorithms\academy\question_bank.py:35:141: E501 line too long (245 > 140 characters)
+backend\algorithms\academy\question_bank.py:38:141: E501 line too long (169 > 140 characters)
+backend\algorithms\academy\question_bank.py:39:141: E501 line too long (158 > 140 characters)
+backend\algorithms\academy\question_bank.py:40:141: E501 line too long (142 > 140 characters)
+backend\algorithms\academy\question_bank.py:41:141: E501 line too long (170 > 140 characters)
+backend\algorithms\academy\question_bank.py:42:141: E501 line too long (214 > 140 characters)
+backend\algorithms\academy\question_bank.py:43:141: E501 line too long (203 > 140 characters)
+backend\algorithms\academy\question_bank.py:44:141: E501 line too long (229 > 140 characters)
+backend\algorithms\academy\question_bank.py:45:141: E501 line too long (196 > 140 characters)
+backend\algorithms\academy\question_bank.py:46:141: E501 line too long (308 > 140 characters)
+backend\algorithms\academy\question_bank.py:49:141: E501 line too long (182 > 140 characters)
+backend\algorithms\academy\question_bank.py:50:141: E501 line too long (172 > 140 characters)
+backend\algorithms\academy\question_bank.py:51:141: E501 line too long (205 > 140 characters)
+backend\algorithms\academy\question_bank.py:52:141: E501 line too long (189 > 140 characters)
+backend\algorithms\academy\question_bank.py:53:141: E501 line too long (228 > 140 characters)
+backend\algorithms\academy\question_bank.py:54:141: E501 line too long (199 > 140 characters)
+backend\algorithms\academy\question_bank.py:55:141: E501 line too long (205 > 140 characters)
+backend\algorithms\academy\question_bank.py:56:141: E501 line too long (195 > 140 characters)
+backend\algorithms\academy\question_bank.py:57:141: E501 line too long (247 > 140 characters)
+backend\algorithms\academy\question_bank.py:60:141: E501 line too long (142 > 140 characters)
+backend\algorithms\academy\question_bank.py:61:141: E501 line too long (172 > 140 characters)
+backend\algorithms\academy\question_bank.py:62:141: E501 line too long (151 > 140 characters)
+backend\algorithms\academy\question_bank.py:63:141: E501 line too long (258 > 140 characters)
+backend\algorithms\academy\question_bank.py:64:141: E501 line too long (281 > 140 characters)
+backend\algorithms\academy\question_bank.py:65:141: E501 line too long (225 > 140 characters)
+backend\algorithms\academy\question_bank.py:66:141: E501 line too long (229 > 140 characters)
+backend\algorithms\academy\question_bank.py:67:141: E501 line too long (239 > 140 characters)
+backend\algorithms\academy\question_bank.py:68:141: E501 line too long (219 > 140 characters)
+backend\algorithms\academy\question_bank.py:73:141: E501 line too long (146 > 140 characters)
+backend\algorithms\academy\question_bank.py:74:141: E501 line too long (144 > 140 characters)
+backend\algorithms\academy\question_bank.py:75:141: E501 line too long (199 > 140 characters)
+backend\algorithms\academy\question_bank.py:76:141: E501 line too long (220 > 140 characters)
+backend\algorithms\academy\question_bank.py:77:141: E501 line too long (254 > 140 characters)
+backend\algorithms\academy\question_bank.py:78:141: E501 line too long (190 > 140 characters)
+backend\algorithms\academy\question_bank.py:79:141: E501 line too long (209 > 140 characters)
+backend\algorithms\academy\question_bank.py:82:141: E501 line too long (161 > 140 characters)
+backend\algorithms\academy\question_bank.py:83:141: E501 line too long (152 > 140 characters)
+backend\algorithms\academy\question_bank.py:84:141: E501 line too long (195 > 140 characters)
+backend\algorithms\academy\question_bank.py:85:141: E501 line too long (229 > 140 characters)
+backend\algorithms\academy\question_bank.py:86:141: E501 line too long (204 > 140 characters)
+backend\algorithms\academy\question_bank.py:87:141: E501 line too long (184 > 140 characters)
+backend\algorithms\academy\question_bank.py:88:141: E501 line too long (229 > 140 characters)
+backend\algorithms\academy\question_bank.py:89:141: E501 line too long (260 > 140 characters)
+backend\algorithms\academy\question_bank.py:90:141: E501 line too long (279 > 140 characters)
+backend\algorithms\academy\question_bank.py:93:141: E501 line too long (192 > 140 characters)
+backend\algorithms\academy\question_bank.py:94:141: E501 line too long (232 > 140 characters)
+backend\algorithms\academy\question_bank.py:95:141: E501 line too long (179 > 140 characters)
+backend\algorithms\academy\question_bank.py:96:141: E501 line too long (190 > 140 characters)
+backend\algorithms\academy\question_bank.py:97:141: E501 line too long (230 > 140 characters)
+backend\algorithms\academy\question_bank.py:98:141: E501 line too long (228 > 140 characters)
+backend\algorithms\academy\question_bank.py:99:141: E501 line too long (190 > 140 characters)
+backend\algorithms\academy\question_bank.py:100:141: E501 line too long (221 > 140 characters)
+backend\algorithms\academy\question_bank.py:101:141: E501 line too long (191 > 140 characters)
+backend\algorithms\academy\question_bank.py:105:141: E501 line too long (164 > 140 characters)
+backend\algorithms\academy\question_bank.py:107:141: E501 line too long (207 > 140 characters)
+backend\algorithms\academy\question_bank.py:108:141: E501 line too long (176 > 140 characters)
+backend\algorithms\academy\question_bank.py:109:141: E501 line too long (178 > 140 characters)
+backend\algorithms\academy\question_bank.py:110:141: E501 line too long (238 > 140 characters)
+backend\algorithms\academy\question_bank.py:111:141: E501 line too long (182 > 140 characters)
+backend\algorithms\academy\question_bank.py:112:141: E501 line too long (191 > 140 characters)
+backend\algorithms\academy\question_bank.py:115:141: E501 line too long (150 > 140 characters)
+backend\algorithms\academy\question_bank.py:116:141: E501 line too long (264 > 140 characters)
+backend\algorithms\academy\question_bank.py:118:141: E501 line too long (241 > 140 characters)
+backend\algorithms\academy\question_bank.py:119:141: E501 line too long (205 > 140 characters)
+backend\algorithms\academy\question_bank.py:120:141: E501 line too long (240 > 140 characters)
+backend\algorithms\academy\question_bank.py:121:141: E501 line too long (209 > 140 characters)
+backend\algorithms\academy\question_bank.py:122:141: E501 line too long (192 > 140 characters)
+backend\algorithms\academy\question_bank.py:123:141: E501 line too long (216 > 140 characters)
+backend\algorithms\academy\question_bank.py:126:141: E501 line too long (149 > 140 characters)
+backend\algorithms\academy\question_bank.py:127:141: E501 line too long (163 > 140 characters)
+backend\algorithms\academy\question_bank.py:128:141: E501 line too long (171 > 140 characters)
+backend\algorithms\academy\question_bank.py:129:141: E501 line too long (189 > 140 characters)
+backend\algorithms\academy\question_bank.py:130:141: E501 line too long (204 > 140 characters)
+backend\algorithms\academy\question_bank.py:131:141: E501 line too long (227 > 140 characters)
+backend\algorithms\academy\question_bank.py:132:141: E501 line too long (235 > 140 characters)
+backend\algorithms\academy\question_bank.py:133:141: E501 line too long (258 > 140 characters)
+backend\algorithms\academy\question_bank.py:134:141: E501 line too long (226 > 140 characters)
+backend\algorithms\academy\question_bank.py:137:141: E501 line too long (256 > 140 characters)
+backend\algorithms\academy\question_bank.py:138:141: E501 line too long (175 > 140 characters)
+backend\algorithms\academy\question_bank.py:139:141: E501 line too long (170 > 140 characters)
+backend\algorithms\academy\question_bank.py:140:141: E501 line too long (195 > 140 characters)
+backend\algorithms\academy\question_bank.py:141:141: E501 line too long (224 > 140 characters)
+backend\algorithms\academy\question_bank.py:142:141: E501 line too long (210 > 140 characters)
+backend\algorithms\academy\question_bank.py:143:141: E501 line too long (224 > 140 characters)
+backend\algorithms\academy\question_bank.py:144:141: E501 line too long (224 > 140 characters)
+backend\algorithms\academy\question_bank.py:145:141: E501 line too long (209 > 140 characters)
+backend\algorithms\academy\question_bank.py:148:141: E501 line too long (163 > 140 characters)
+backend\algorithms\academy\question_bank.py:149:141: E501 line too long (202 > 140 characters)
+backend\algorithms\academy\question_bank.py:150:141: E501 line too long (189 > 140 characters)
+backend\algorithms\academy\question_bank.py:151:141: E501 line too long (175 > 140 characters)
+backend\algorithms\academy\question_bank.py:152:141: E501 line too long (194 > 140 characters)
+backend\algorithms\academy\question_bank.py:153:141: E501 line too long (215 > 140 characters)
+backend\algorithms\academy\question_bank.py:154:141: E501 line too long (229 > 140 characters)
+backend\algorithms\academy\question_bank.py:155:141: E501 line too long (225 > 140 characters)
+backend\algorithms\academy\question_bank.py:156:141: E501 line too long (208 > 140 characters)
+backend\algorithms\academy\question_bank.py:160:141: E501 line too long (159 > 140 characters)
+backend\algorithms\academy\question_bank.py:161:141: E501 line too long (176 > 140 characters)
+backend\algorithms\academy\question_bank.py:162:141: E501 line too long (200 > 140 characters)
+backend\algorithms\academy\question_bank.py:163:141: E501 line too long (194 > 140 characters)
+backend\algorithms\academy\question_bank.py:164:141: E501 line too long (200 > 140 characters)
+backend\algorithms\academy\question_bank.py:165:141: E501 line too long (212 > 140 characters)
+backend\algorithms\academy\question_bank.py:166:141: E501 line too long (205 > 140 characters)
+backend\algorithms\academy\question_bank.py:167:141: E501 line too long (205 > 140 characters)
+backend\algorithms\academy\question_bank.py:173:141: E501 line too long (182 > 140 characters)
+backend\algorithms\academy\question_bank.py:174:141: E501 line too long (170 > 140 characters)
+backend\algorithms\academy\question_bank.py:176:141: E501 line too long (165 > 140 characters)
+backend\algorithms\academy\question_bank.py:177:141: E501 line too long (263 > 140 characters)
+backend\algorithms\academy\question_bank.py:178:141: E501 line too long (189 > 140 characters)
+backend\algorithms\academy\question_bank.py:181:141: E501 line too long (155 > 140 characters)
+backend\algorithms\academy\question_bank.py:182:141: E501 line too long (149 > 140 characters)
+backend\algorithms\academy\question_bank.py:183:141: E501 line too long (173 > 140 characters)
+backend\algorithms\academy\question_bank.py:184:141: E501 line too long (185 > 140 characters)
+backend\algorithms\academy\question_bank.py:185:141: E501 line too long (162 > 140 characters)
+backend\algorithms\academy\question_bank.py:186:141: E501 line too long (188 > 140 characters)
+backend\algorithms\academy\question_bank.py:189:141: E501 line too long (193 > 140 characters)
+backend\algorithms\academy\question_bank.py:190:141: E501 line too long (245 > 140 characters)
+backend\algorithms\academy\question_bank.py:191:141: E501 line too long (219 > 140 characters)
+backend\algorithms\academy\question_bank.py:192:141: E501 line too long (212 > 140 characters)
+backend\algorithms\academy\question_bank.py:193:141: E501 line too long (180 > 140 characters)
+backend\algorithms\academy\question_bank.py:194:141: E501 line too long (211 > 140 characters)
+backend\algorithms\academy\question_bank.py:197:141: E501 line too long (144 > 140 characters)
+backend\algorithms\academy\question_bank.py:198:141: E501 line too long (151 > 140 characters)
+backend\algorithms\academy\question_bank.py:199:141: E501 line too long (190 > 140 characters)
+backend\algorithms\academy\question_bank.py:200:141: E501 line too long (190 > 140 characters)
+backend\algorithms\academy\question_bank.py:201:141: E501 line too long (169 > 140 characters)
+backend\algorithms\academy\question_bank.py:202:141: E501 line too long (230 > 140 characters)
+backend\algorithms\academy\question_bank.py:205:141: E501 line too long (169 > 140 characters)
+backend\algorithms\academy\question_bank.py:206:141: E501 line too long (192 > 140 characters)
+backend\algorithms\academy\question_bank.py:207:141: E501 line too long (199 > 140 characters)
+backend\algorithms\academy\question_bank.py:208:141: E501 line too long (184 > 140 characters)
+backend\algorithms\academy\question_bank.py:209:141: E501 line too long (169 > 140 characters)
+backend\algorithms\academy\question_bank.py:210:141: E501 line too long (201 > 140 characters)
+backend\algorithms\academy\question_bank.py:213:141: E501 line too long (151 > 140 characters)
+backend\algorithms\academy\question_bank.py:214:141: E501 line too long (167 > 140 characters)
+backend\algorithms\academy\question_bank.py:215:141: E501 line too long (183 > 140 characters)
+backend\algorithms\academy\question_bank.py:216:141: E501 line too long (237 > 140 characters)
+backend\algorithms\academy\question_bank.py:217:141: E501 line too long (171 > 140 characters)
+backend\algorithms\academy\question_bank.py:218:141: E501 line too long (202 > 140 characters)
+backend\algorithms\academy\question_bank.py:221:141: E501 line too long (169 > 140 characters)
+backend\algorithms\academy\question_bank.py:222:141: E501 line too long (205 > 140 characters)
+backend\algorithms\academy\question_bank.py:223:141: E501 line too long (169 > 140 characters)
+backend\algorithms\academy\question_bank.py:224:141: E501 line too long (198 > 140 characters)
+backend\algorithms\academy\question_bank.py:225:141: E501 line too long (169 > 140 characters)
+backend\algorithms\academy\question_bank.py:226:141: E501 line too long (198 > 140 characters)
+backend\algorithms\academy\question_bank.py:229:141: E501 line too long (188 > 140 characters)
+backend\algorithms\academy\question_bank.py:230:141: E501 line too long (176 > 140 characters)
+backend\algorithms\academy\question_bank.py:231:141: E501 line too long (223 > 140 characters)
+backend\algorithms\academy\question_bank.py:232:141: E501 line too long (287 > 140 characters)
+backend\algorithms\academy\question_bank.py:233:141: E501 line too long (195 > 140 characters)
+backend\algorithms\academy\question_bank.py:234:141: E501 line too long (212 > 140 characters)
+backend\algorithms\academy\question_bank.py:237:141: E501 line too long (236 > 140 characters)
+backend\algorithms\academy\question_bank.py:238:141: E501 line too long (237 > 140 characters)
+backend\algorithms\academy\question_bank.py:239:141: E501 line too long (237 > 140 characters)
+backend\algorithms\academy\question_bank.py:240:141: E501 line too long (191 > 140 characters)
+backend\algorithms\academy\question_bank.py:241:141: E501 line too long (198 > 140 characters)
+backend\algorithms\academy\question_bank.py:242:141: E501 line too long (238 > 140 characters)
+backend\algorithms\academy\question_bank.py:256:141: E501 line too long (166 > 140 characters)
+backend\algorithms\academy\question_bank.py:266:141: E501 line too long (146 > 140 characters)
+backend\algorithms\academy\question_bank.py:283:141: E501 line too long (167 > 140 characters)
+backend\algorithms\academy\question_bank.py:284:141: E501 line too long (166 > 140 characters)
+backend\algorithms\candidate_state\capability_state.py:6:1: E302 expected 2 blank lines, found 1
+backend\algorithms\candidate_state\capability_state.py:37:1: W293 blank line contains whitespace
+backend\algorithms\candidate_state\capability_state.py:50:1: W293 blank line contains whitespace
+backend\algorithms\candidate_state\capability_state.py:75:1: W293 blank line contains whitespace
+backend\algorithms\candidate_state\capability_state.py:89:23: E701 multiple statements on one line (colon)
+backend\algorithms\candidate_state\capability_state.py:105:23: E701 multiple statements on one line (colon)
+backend\algorithms\gap_engine\gap_calculator.py:1:1: F401 'typing.Dict' imported but unused
+backend\algorithms\gap_engine\gap_calculator.py:1:1: F401 'typing.Any' imported but unused
+backend\algorithms\gap_engine\gap_calculator.py:5:1: E302 expected 2 blank lines, found 1
+backend\algorithms\gap_engine\gap_calculator.py:24:1: W293 blank line contains whitespace
+backend\algorithms\gap_engine\historical.py:5:1: E302 expected 2 blank lines, found 1
+backend\algorithms\gap_engine\missing_target.py:1:1: F401 'typing.Dict' imported but unused
+backend\algorithms\gap_engine\missing_target.py:1:1: F401 'typing.Any' imported but unused
+backend\algorithms\gap_engine\missing_target.py:5:1: E302 expected 2 blank lines, found 1
+backend\algorithms\gap_engine\missing_target.py:23:1: W293 blank line contains whitespace
+backend\algorithms\gap_engine\missing_target.py:35:1: W293 blank line contains whitespace
+backend\algorithms\gap_engine\missing_target.py:41:1: W293 blank line contains whitespace
+backend\algorithms\gap_engine\missing_target.py:53:1: W293 blank line contains whitespace
+backend\algorithms\interview\adaptive_session.py:1:1: F401 'typing.List' imported but unused
+backend\algorithms\interview\adaptive_session.py:3:1: F401 'backend.models.schemas.InformationValueQuestion' imported but unused
+backend\algorithms\interview\adaptive_session.py:3:1: F401 'backend.models.schemas.MissingTarget' imported but unused
+backend\algorithms\interview\adaptive_session.py:4:1: F401 'backend.algorithms.gap_engine.gap_calculator.GapEngine' imported but unused
+backend\algorithms\interview\adaptive_session.py:9:1: E302 expected 2 blank lines, found 1
+backend\algorithms\interview\anti_overlap.py:1:1: F401 'typing.List' imported but unused
+backend\algorithms\interview\anti_overlap.py:1:1: F401 'typing.Dict' imported but unused
+backend\algorithms\interview\anti_overlap.py:1:1: F401 'typing.Any' imported but unused
+backend\algorithms\interview\anti_overlap.py:6:1: E302 expected 2 blank lines, found 1
+backend\algorithms\interview\confidence_update.py:1:1: F401 'typing.Dict' imported but unused
+backend\algorithms\interview\confidence_update.py:1:1: F401 'typing.Any' imported but unused
+backend\algorithms\interview\info_value.py:8:141: E501 line too long (151 > 140 characters)
+backend\algorithms\interview\info_value.py:20:141: E501 line too long (155 > 140 characters)
+backend\algorithms\interview\info_value.py:32:141: E501 line too long (149 > 140 characters)
+backend\algorithms\interview\info_value.py:37:141: E501 line too long (145 > 140 characters)
+backend\algorithms\interview\info_value.py:44:141: E501 line too long (147 > 140 characters)
+backend\algorithms\interview\info_value.py:78:1: E302 expected 2 blank lines, found 1
+backend\algorithms\interview\info_value.py:104:1: W293 blank line contains whitespace
+backend\algorithms\ranking\candidate_ranker.py:1:1: F401 'typing.Any' imported but unused
+backend\algorithms\ranking\candidate_ranker.py:4:1: E302 expected 2 blank lines, found 1
+backend\algorithms\ranking\impact_report.py:41:141: E501 line too long (159 > 140 characters)
+backend\algorithms\ranking\impact_report.py:61:141: E501 line too long (154 > 140 characters)
+backend\algorithms\ranking\impact_report.py:120:141: E501 line too long (141 > 140 characters)
+backend\algorithms\ranking\impact_report.py:204:141: E501 line too long (148 > 140 characters)
+backend\algorithms\ranking\sensitivity.py:5:1: E302 expected 2 blank lines, found 1
+backend\algorithms\ranking\sensitivity.py:5:141: E501 line too long (144 > 140 characters)
+backend\algorithms\ranking\sensitivity.py:100:141: E501 line too long (147 > 140 characters)
+backend\algorithms\recommendation\learning_path.py:1:1: F401 'typing.Dict' imported but unused
+backend\algorithms\recommendation\learning_path.py:1:1: F401 'typing.Any' imported but unused
+backend\algorithms\recommendation\learning_path.py:14:1: E302 expected 2 blank lines, found 1
+backend\algorithms\recommendation\learning_path.py:38:1: W293 blank line contains whitespace
+backend\algorithms\recommendation\skill_void.py:2:1: F401 'typing.Dict' imported but unused
+backend\algorithms\recommendation\skill_void.py:2:1: F401 'typing.Any' imported but unused
+backend\algorithms\recommendation\skill_void.py:5:1: E302 expected 2 blank lines, found 1
+backend\algorithms\recommendation\two_sided.py:4:1: F401 'backend.models.schemas.CapabilityStateSchema' imported but unused
+backend\algorithms\recommendation\two_sided.py:10:1: E302 expected 2 blank lines, found 1
+backend\algorithms\recommendation\two_sided.py:51:141: E501 line too long (151 > 140 characters)
+backend\algorithms\retrieval\adaptive_retrieval.py:6:1: E302 expected 2 blank lines, found 1
+backend\algorithms\skill_graph\graph_manager.py:7:1: E302 expected 2 blank lines, found 1
+backend\algorithms\skill_graph\graph_manager.py:25:1: W293 blank line contains whitespace
+backend\algorithms\skill_graph\graph_manager.py:38:1: W293 blank line contains whitespace
+backend\algorithms\skill_graph\graph_manager.py:44:1: W293 blank line contains whitespace
+backend\algorithms\skill_graph\graph_manager.py:51:1: W293 blank line contains whitespace
+backend\algorithms\skill_graph\graph_manager.py:67:1: W293 blank line contains whitespace
+backend\algorithms\skill_graph\graph_manager.py:71:23: E701 multiple statements on one line (colon)
+backend\algorithms\skill_graph\graph_manager.py:93:1: W293 blank line contains whitespace
+backend\algorithms\skill_graph\graph_manager.py:97:28: E701 multiple statements on one line (colon)
+backend\algorithms\skill_graph\graph_manager.py:105:1: W293 blank line contains whitespace
+backend\algorithms\verifier\skill_verifier.py:1:1: F401 'typing.Dict' imported but unused
+backend\algorithms\verifier\skill_verifier.py:1:1: F401 'typing.Any' imported but unused
+backend\algorithms\verifier\skill_verifier.py:6:1: E302 expected 2 blank lines, found 1
+backend\algorithms\verifier\skill_verifier.py:10:141: E501 line too long (147 > 140 characters)
+backend\algorithms\verifier\skill_verifier.py:23:141: E501 line too long (142 > 140 characters)
+backend\api\applications.py:9:1: F401 'backend.auth.security.get_current_user' imported but unused
+backend\api\applications.py:14:1: E302 expected 2 blank lines, found 1
+backend\api\applications.py:18:1: E302 expected 2 blank lines, found 1
+backend\api\applications.py:53:1: E302 expected 2 blank lines, found 1
+backend\api\applications.py:135:1: E302 expected 2 blank lines, found 1
+backend\api\candidates.py:4:1: F401 'typing.List' imported but unused
+backend\api\candidates.py:10:141: E501 line too long (152 > 140 characters)
+backend\api\candidates.py:24:1: F401 'backend.models.schemas.CapabilityStateSchema' imported but unused
+backend\api\candidates.py:36:141: E501 line too long (143 > 140 characters)
+backend\api\candidates.py:69:141: E501 line too long (153 > 140 characters)
+backend\api\candidates.py:120:141: E501 line too long (163 > 140 characters)
+backend\api\candidates.py:129:141: E501 line too long (162 > 140 characters)
+backend\api\candidates.py:136:141: E501 line too long (157 > 140 characters)
+backend\api\candidates.py:159:141: E501 line too long (148 > 140 characters)
+backend\api\candidates.py:226:141: E501 line too long (145 > 140 characters)
+backend\api\candidates.py:233:141: E501 line too long (153 > 140 characters)
+backend\api\candidates.py:242:141: E501 line too long (154 > 140 characters)
+backend\api\candidates.py:244:141: E501 line too long (162 > 140 characters)
+backend\api\candidates.py:323:1: E302 expected 2 blank lines, found 1
+backend\api\candidates.py:335:1: E302 expected 2 blank lines, found 1
+backend\api\candidates.py:350:1: W293 blank line contains whitespace
+backend\api\candidates.py:371:1: E302 expected 2 blank lines, found 1
+backend\api\candidates.py:384:1: W293 blank line contains whitespace
+backend\api\candidates.py:405:1: E302 expected 2 blank lines, found 1
+backend\api\candidates.py:420:1: W293 blank line contains whitespace
+backend\api\candidates.py:428:1: E302 expected 2 blank lines, found 1
+backend\api\candidates.py:442:1: W293 blank line contains whitespace
+backend\api\candidates.py:450:1: E302 expected 2 blank lines, found 1
+backend\api\candidates.py:464:1: W293 blank line contains whitespace
+backend\api\companies.py:11:1: E302 expected 2 blank lines, found 1
+backend\api\companies.py:16:1: E302 expected 2 blank lines, found 1
+backend\api\companies.py:37:1: E302 expected 2 blank lines, found 1
+backend\api\companies.py:45:141: E501 line too long (151 > 140 characters)
+backend\api\companies.py:47:49: W291 trailing whitespace
+backend\api\companies.py:64:1: E302 expected 2 blank lines, found 1
+backend\api\companies.py:66:1: E304 blank lines found after function decorator
+backend\api\companies.py:70:1: E302 expected 2 blank lines, found 1
+backend\api\companies.py:87:1: E302 expected 2 blank lines, found 1
+backend\api\companies.py:88:141: E501 line too long (159 > 140 characters)
+backend\api\graph.py:1:1: F401 'fastapi.HTTPException' imported but unused
+backend\api\graph.py:10:1: E302 expected 2 blank lines, found 1
+backend\api\graph.py:15:1: E302 expected 2 blank lines, found 1
+backend\api\graph.py:20:1: E302 expected 2 blank lines, found 1
+backend\api\graph.py:25:1: E302 expected 2 blank lines, found 1
+backend\api\graph.py:33:1: E302 expected 2 blank lines, found 1
+backend\api\interview.py:6:1: F401 'backend.database.models.CandidateDB' imported but unused
+backend\api\interview.py:16:1: E302 expected 2 blank lines, found 1
+backend\api\interview.py:24:1: E302 expected 2 blank lines, found 1
+backend\api\interview.py:34:1: W293 blank line contains whitespace
+backend\api\jobs.py:2:1: F401 'typing.Dict' imported but unused
+backend\api\jobs.py:2:1: F401 'typing.Any' imported but unused
+backend\api\jobs.py:7:1: F401 'backend.database.models.CandidateDB' imported but unused
+backend\api\jobs.py:8:1: F401 'backend.models.schemas.CanonicalJob' imported but unused
+backend\api\jobs.py:8:1: F401 'backend.models.schemas.CandidateRanking' imported but unused
+backend\api\jobs.py:9:1: F401 'backend.algorithms.skill_graph.graph_manager.SkillGraphManager' imported but unused
+backend\api\jobs.py:10:1: F401 'backend.algorithms.candidate_state.capability_state.CandidateCapabilityStateManager' imported but unused
+backend\api\jobs.py:11:1: F401 'backend.algorithms.gap_engine.gap_calculator.GapEngine' imported but unused
+backend\api\jobs.py:12:1: F401 'backend.algorithms.ranking.candidate_ranker.CandidateRanker' imported but unused
+backend\api\jobs.py:17:1: F401 'ml.extraction.skill_taxonomy.category_for' imported but unused
+backend\api\jobs.py:21:1: E302 expected 2 blank lines, found 1
+backend\api\jobs.py:32:1: E302 expected 2 blank lines, found 1
+backend\api\jobs.py:44:141: E501 line too long (195 > 140 characters)
+backend\api\jobs.py:46:141: E501 line too long (166 > 140 characters)
+backend\api\jobs.py:58:141: E501 line too long (159 > 140 characters)
+backend\api\jobs.py:60:141: E501 line too long (144 > 140 characters)
+backend\api\jobs.py:69:141: E501 line too long (143 > 140 characters)
+backend\api\jobs.py:110:1: E302 expected 2 blank lines, found 1
+backend\api\jobs.py:115:1: W293 blank line contains whitespace
+backend\api\jobs.py:130:1: E302 expected 2 blank lines, found 1
+backend\api\jobs.py:160:1: E302 expected 2 blank lines, found 1
+backend\api\metrics.py:16:141: E501 line too long (141 > 140 characters)
+backend\api\recruiter.py:22:99: F821 undefined name 'Dict'
+backend\api\recruiter.py:22:109: F821 undefined name 'Any'
+backend\api\recruiter.py:36:80: F821 undefined name 'Dict'
+backend\api\recruiter.py:36:90: F821 undefined name 'Any'
+backend\api\recruiter.py:37:17: F821 undefined name 'Dict'
+backend\api\recruiter.py:46:52: F821 undefined name 'Dict'
+backend\api\recruiter.py:47:16: F821 undefined name 'Dict'
+backend\api\recruiter.py:118:41: F821 undefined name 'Dict'
+backend\api\recruiter.py:118:51: F821 undefined name 'Any'
+backend\api\recruiter.py:118:80: F821 undefined name 'Dict'
+backend\api\recruiter.py:118:90: F821 undefined name 'Dict'
+backend\api\recruiter.py:118:100: F821 undefined name 'Any'
+backend\api\recruiter.py:140:141: E501 line too long (162 > 140 characters)
+backend\api\seed.py:8:1: E302 expected 2 blank lines, found 1
+backend\api\tracker.py:47:141: E501 line too long (148 > 140 characters)
+backend\api\tracker.py:77:141: E501 line too long (166 > 140 characters)
+backend\api\ux.py:16:141: E501 line too long (158 > 140 characters)
+backend\api\ux.py:17:141: E501 line too long (176 > 140 characters)
+backend\api\ux.py:18:141: E501 line too long (155 > 140 characters)
+backend\api\ux.py:19:141: E501 line too long (181 > 140 characters)
+backend\api\ux.py:20:141: E501 line too long (164 > 140 characters)
+backend\api\ux.py:21:141: E501 line too long (203 > 140 characters)
+backend\api\ux.py:41:141: E501 line too long (151 > 140 characters)
+backend\api\ux.py:42:141: E501 line too long (146 > 140 characters)
+backend\api\ux.py:71:141: E501 line too long (170 > 140 characters)
+backend\database\migration.py:8:1: E302 expected 2 blank lines, found 1
+backend\database\migration.py:19:1: E302 expected 2 blank lines, found 1
+backend\database\migration.py:46:30: W291 trailing whitespace
+backend\database\migration.py:57:141: E501 line too long (154 > 140 characters)
+backend\database\models.py:6:1: E302 expected 2 blank lines, found 1
+backend\database\models.py:148:141: E501 line too long (143 > 140 characters)
+backend\database\session.py:17:1: E302 expected 2 blank lines, found 1
+backend\database\session.py:24:1: E302 expected 2 blank lines, found 1
+backend\database\session.py:29:1: W391 blank line at end of file
+backend\demo_data.py:5:141: E501 line too long (143 > 140 characters)
+backend\demo_data.py:6:141: E501 line too long (160 > 140 characters)
+backend\demo_data.py:7:141: E501 line too long (156 > 140 characters)
+backend\demo_data.py:10:1: E302 expected 2 blank lines, found 1
+backend\demo_data.py:13:1: E305 expected 2 blank lines after class or function definition, found 1
+backend\demo_data.py:22:141: E501 line too long (237 > 140 characters)
+backend\demo_data.py:40:141: E501 line too long (209 > 140 characters)
+backend\demo_data.py:43:141: E501 line too long (142 > 140 characters)
+backend\demo_data.py:58:141: E501 line too long (228 > 140 characters)
+backend\demo_data.py:71:141: E501 line too long (234 > 140 characters)
+backend\demo_data.py:72:141: E501 line too long (185 > 140 characters)
+backend\demo_data.py:73:141: E501 line too long (224 > 140 characters)
+backend\demo_data.py:74:141: E501 line too long (208 > 140 characters)
+backend\demo_data.py:75:141: E501 line too long (180 > 140 characters)
+backend\demo_data.py:76:141: E501 line too long (221 > 140 characters)
+backend\demo_data.py:77:141: E501 line too long (229 > 140 characters)
+backend\demo_data.py:78:141: E501 line too long (168 > 140 characters)
+backend\demo_data.py:79:141: E501 line too long (240 > 140 characters)
+backend\demo_data.py:80:141: E501 line too long (231 > 140 characters)
+backend\demo_data.py:81:141: E501 line too long (146 > 140 characters)
+backend\demo_data.py:82:141: E501 line too long (211 > 140 characters)
+backend\demo_data.py:83:141: E501 line too long (246 > 140 characters)
+backend\demo_data.py:84:141: E501 line too long (158 > 140 characters)
+backend\demo_data.py:85:141: E501 line too long (261 > 140 characters)
+backend\demo_data.py:230:141: E501 line too long (145 > 140 characters)
+backend\demo_data.py:231:141: E501 line too long (145 > 140 characters)
+backend\demo_data.py:232:141: E501 line too long (147 > 140 characters)
+backend\demo_data.py:234:141: E501 line too long (141 > 140 characters)
+backend\demo_data.py:236:141: E501 line too long (152 > 140 characters)
+backend\demo_data.py:239:141: E501 line too long (160 > 140 characters)
+backend\demo_data.py:240:141: E501 line too long (161 > 140 characters)
+backend\demo_data.py:242:1: W391 blank line at end of file
+backend\document\canonical_builder.py:61:9: E741 ambiguous variable name 'l'
+backend\document\parser.py:209:141: E501 line too long (176 > 140 characters)
+backend\evidence\provenance.py:3:1: F401 'typing.Dict' imported but unused
+backend\evidence\provenance.py:3:1: F401 'typing.Any' imported but unused
+backend\evidence\provenance.py:17:1: E302 expected 2 blank lines, found 1
+backend\evidence\provenance.py:29:1: W293 blank line contains whitespace
+backend\evidence\provenance.py:32:45: E701 multiple statements on one line (colon)
+backend\evidence\provenance.py:33:46: E701 multiple statements on one line (colon)
+backend\evidence\provenance.py:34:51: E701 multiple statements on one line (colon)
+backend\evidence\provenance.py:35:49: E701 multiple statements on one line (colon)
+backend\main.py:1:1: F401 'os' imported but unused
+backend\main.py:6:1: F401 'fastapi.staticfiles.StaticFiles' imported but unused
+backend\main.py:30:141: E501 line too long (150 > 140 characters)
+backend\metrics\measurements.py:4:1: F401 'time' imported but unused
+backend\metrics\software_metrics.py:20:1: F401 'typing.Tuple' imported but unused
+backend\metrics\software_metrics.py:108:141: E501 line too long (147 > 140 characters)
+backend\metrics\software_metrics.py:124:23: E741 ambiguous variable name 'l'
+backend\metrics\software_metrics.py:125:25: E741 ambiguous variable name 'l'
+backend\metrics\software_metrics.py:155:141: E501 line too long (141 > 140 characters)
+backend\metrics\software_metrics.py:190:23: E741 ambiguous variable name 'l'
+backend\metrics\software_metrics.py:191:25: E741 ambiguous variable name 'l'
+backend\metrics\software_metrics.py:425:141: E501 line too long (160 > 140 characters)
+backend\models\schemas.py:5:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:14:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:27:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:32:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:39:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:57:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:65:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:76:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:83:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:89:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:99:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:107:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:116:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:122:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:130:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:145:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:158:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:167:1: E302 expected 2 blank lines, found 1
+backend\models\schemas.py:173:1: E302 expected 2 blank lines, found 1
+backend\seed_data.py:1:1: F401 'uuid' imported but unused
+backend\seed_data.py:3:1: F401 'typing.List' imported but unused
+backend\seed_data.py:3:1: F401 'typing.Dict' imported but unused
+backend\seed_data.py:3:1: F401 'typing.Any' imported but unused
+backend\seed_data.py:5:1: F401 'backend.database.models.SkillNodeDB' imported but unused
+backend\seed_data.py:5:1: F401 'backend.database.models.SkillEdgeDB' imported but unused
+backend\seed_data.py:5:1: F401 'backend.database.models.HistoricalClusterDB' imported but unused
+backend\seed_data.py:13:1: F401 'ml.extraction.skill_taxonomy.category_for' imported but unused
+backend\seed_data.py:26:141: E501 line too long (142 > 140 characters)
+backend\seed_data.py:51:141: E501 line too long (149 > 140 characters)
+backend\seed_data.py:52:141: E501 line too long (160 > 140 characters)
+backend\seed_data.py:73:141: E501 line too long (155 > 140 characters)
+backend\seed_data.py:75:141: E501 line too long (146 > 140 characters)
+backend\seed_data.py:77:141: E501 line too long (151 > 140 characters)
+backend\seed_data.py:78:141: E501 line too long (161 > 140 characters)
+backend\seed_data.py:90:141: E501 line too long (142 > 140 characters)
+backend\seed_data.py:111:141: E501 line too long (180 > 140 characters)
+backend\seed_data.py:118:141: E501 line too long (179 > 140 characters)
+backend\telemetry.py:25:141: E501 line too long (141 > 140 characters)
+ml\embeddings\vector_store.py:1:1: F401 'numpy as np' imported but unused
+ml\embeddings\vector_store.py:2:1: F401 'typing.List' imported but unused
+ml\embeddings\vector_store.py:2:1: F401 'typing.Dict' imported but unused
+ml\embeddings\vector_store.py:2:1: F401 'typing.Any' imported but unused
+ml\embeddings\vector_store.py:6:1: E302 expected 2 blank lines, found 1
+ml\evaluation\baselines.py:15:141: E501 line too long (142 > 140 characters)
+ml\evaluation\baselines.py:29:141: E501 line too long (144 > 140 characters)
+ml\evaluation\baselines.py:35:141: E501 line too long (144 > 140 characters)
+ml\evaluation\baselines.py:36:141: E501 line too long (178 > 140 characters)
+ml\evaluation\benchmark.py:9:1: F401 're' imported but unused
+ml\evaluation\benchmark.py:10:1: F401 'typing.Tuple' imported but unused
+ml\evaluation\benchmark.py:26:141: E501 line too long (146 > 140 characters)
+ml\evaluation\benchmark.py:27:141: E501 line too long (169 > 140 characters)
+ml\evaluation\benchmark.py:153:141: E501 line too long (158 > 140 characters)
+ml\extraction\entity_extractor.py:91:9: E741 ambiguous variable name 'l'
+ml\extraction\resume_structure.py:7:141: E501 line too long (179 > 140 characters)
+ml\extraction\resume_structure.py:8:141: E501 line too long (168 > 140 characters)
+ml\extraction\resume_structure.py:9:141: E501 line too long (216 > 140 characters)
+ml\extraction\resume_structure.py:10:141: E501 line too long (143 > 140 characters)
+ml\extraction\resume_structure.py:11:141: E501 line too long (248 > 140 characters)
+ml\extraction\resume_structure.py:12:141: E501 line too long (168 > 140 characters)
+ml\extraction\resume_structure.py:13:141: E501 line too long (177 > 140 characters)
+ml\extraction\resume_structure.py:25:141: E501 line too long (213 > 140 characters)
+ml\extraction\resume_structure.py:30:141: E501 line too long (153 > 140 characters)
+ml\extraction\resume_structure.py:36:141: E501 line too long (278 > 140 characters)
+ml\extraction\resume_structure.py:38:141: E501 line too long (283 > 140 characters)
+ml\extraction\resume_structure.py:129:32: E741 ambiguous variable name 'l'
+ml\extraction\resume_structure.py:291:19: E741 ambiguous variable name 'l'
+ml\extraction\skill_taxonomy.py:197:1: E302 expected 2 blank lines, found 1
+ml\extraction\skill_taxonomy.py:199:5: E301 expected 1 blank line, found 0
+ml\extraction\skill_taxonomy.py:204:1: E302 expected 2 blank lines, found 1
+ml\extraction\skill_taxonomy.py:225:1: E305 expected 2 blank lines after class or function definition, found 1
+ml\extraction\skill_taxonomy.py:229:1: E302 expected 2 blank lines, found 1
+ml\extraction\skill_taxonomy.py:235:1: E302 expected 2 blank lines, found 1
+ml\layout\layout_analyzer.py:1:1: F401 'typing.List' imported but unused
+ml\layout\layout_analyzer.py:1:1: F401 'typing.Any' imported but unused
+ml\layout\layout_analyzer.py:4:1: E302 expected 2 blank lines, found 1
+ml\layout\layout_analyzer.py:6:1: W293 blank line contains whitespace
+ml\layout\layout_analyzer.py:9:27: E701 multiple statements on one line (colon)
+ml\layout\layout_analyzer.py:10:28: E701 multiple statements on one line (colon)
+1     E127 continuation line over-indented for visual indent
+1     E301 expected 1 blank line, found 0
+76    E302 expected 2 blank lines, found 1
+1     E304 blank lines found after function decorator
+2     E305 expected 2 blank lines after class or function definition, found 1
+297   E501 line too long (156 > 140 characters)
+10    E701 multiple statements on one line (colon)
+10    E741 ambiguous variable name 'l'
+58    F401 'typing.Dict' imported but unused
+12    F821 undefined name 'Dict'
+2     W291 trailing whitespace
+26    W293 blank line contains whitespace
+2     W391 blank line at end of file
+498

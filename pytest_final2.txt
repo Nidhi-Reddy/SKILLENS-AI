@@ -1,0 +1,138 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.14.4, pytest-9.1.1, pluggy-1.6.0 -- C:\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\cheem\Desktop\SKILLENS-AI
+plugins: anyio-4.13.0, cov-7.1.0
+collecting ... collected 11 items
+
+tests/test_academy_evidence.py::test_academy_levels_unlock_and_create_evidence PASSED [  9%]
+tests/test_academy_evidence.py::test_question_bank_is_well_formed PASSED [ 18%]
+tests/test_anti_overlap.py::test_anti_overlap_protection PASSED          [ 27%]
+tests/test_document_parser.py::test_document_parser_raw_text PASSED      [ 36%]
+tests/test_e2e_workflow.py::test_full_26_step_end_to_end_workflow PASSED [ 45%]
+tests/test_extraction_quality.py::test_skills_are_backed_by_evidence_and_no_false_positives PASSED [ 54%]
+tests/test_extraction_quality.py::test_structure_parsing PASSED          [ 63%]
+tests/test_extraction_quality.py::test_job_description_analysis_separates_required_and_preferred PASSED [ 72%]
+tests/test_extraction_quality.py::test_benchmark_is_computed_not_hard_coded PASSED [ 81%]
+tests/test_ranking_sensitivity.py::test_ranking_sensitivity_engine PASSED [ 90%]
+python : C:\Python314\Lib\collections\__init__.py:453: ResourceWarning: unclosed database in 
+<sqlite3.Connection object at 0x0000017F6FE68A90>
+At line:1 char:1
++ python -m pytest -v --cov=backend --cov=ml --cov-report=term 2>&1 | O ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Python314\Li...00017F6FE68A90>:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Python314\Lib\collections\__init__.py:453: ResourceWarning: unclosed database in <sqlite3.Connection 
+object at 0x0000017F700453F0>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Python314\Lib\collections\__init__.py:453: ResourceWarning: unclosed database in <sqlite3.Connection 
+object at 0x0000017F700476A0>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Python314\Lib\collections\__init__.py:453: ResourceWarning: unclosed database in <sqlite3.Connection 
+object at 0x0000017F71091F30>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+tests/test_security_rbac.py::test_tenant_isolation_and_rbac PASSED       [100%]
+
+============================== warnings summary ===============================
+tests/test_e2e_workflow.py: 13 warnings
+  C:\Users\cheem\Desktop\SKILLENS-AI\backend\models\schemas.py:24: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    timestamp: str = Field(default_factory=lambda: datetime.utcnow().isoformat())
+
+tests/test_e2e_workflow.py::test_full_26_step_end_to_end_workflow
+  C:\Users\cheem\Desktop\SKILLENS-AI\backend\models\schemas.py:143: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    timestamp: str = Field(default_factory=lambda: datetime.utcnow().isoformat())
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.14.4-final-0 _______________
+
+Name                                                     Stmts   Miss  Cover
+----------------------------------------------------------------------------
+backend\__init__.py                                          0      0   100%
+backend\algorithms\__init__.py                               0      0   100%
+backend\algorithms\academy\__init__.py                       0      0   100%
+backend\algorithms\academy\academy_engine.py               188     37    80%
+backend\algorithms\academy\question_bank.py                 43      6    86%
+backend\algorithms\candidate_state\__init__.py               0      0   100%
+backend\algorithms\candidate_state\capability_state.py      32      8    75%
+backend\algorithms\gap_engine\__init__.py                    0      0   100%
+backend\algorithms\gap_engine\gap_calculator.py             37      6    84%
+backend\algorithms\gap_engine\historical.py                 40     33    18%
+backend\algorithms\gap_engine\missing_target.py             21      1    95%
+backend\algorithms\interview\__init__.py                     0      0   100%
+backend\algorithms\interview\adaptive_session.py            41     41     0%
+backend\algorithms\interview\anti_overlap.py                16      1    94%
+backend\algorithms\interview\confidence_update.py           62      9    85%
+backend\algorithms\interview\info_value.py                  23      0   100%
+backend\algorithms\ranking\__init__.py                       0      0   100%
+backend\algorithms\ranking\candidate_ranker.py              54      5    91%
+backend\algorithms\ranking\impact_report.py                142    142     0%
+backend\algorithms\ranking\sensitivity.py                   55      2    96%
+backend\algorithms\recommendation\__init__.py                0      0   100%
+backend\algorithms\recommendation\learning_path.py          23     23     0%
+backend\algorithms\recommendation\skill_void.py             28     28     0%
+backend\algorithms\recommendation\two_sided.py              71     71     0%
+backend\algorithms\retrieval\__init__.py                     0      0   100%
+backend\algorithms\retrieval\adaptive_retrieval.py          38      6    84%
+backend\algorithms\skill_graph\__init__.py                   0      0   100%
+backend\algorithms\skill_graph\graph_manager.py             88     32    64%
+backend\algorithms\talent_filter.py                         87     87     0%
+backend\algorithms\verifier\__init__.py                      0      0   100%
+backend\algorithms\verifier\skill_verifier.py               30      9    70%
+backend\api\__init__.py                                      0      0   100%
+backend\api\academy.py                                      38     38     0%
+backend\api\applications.py                                 79     79     0%
+backend\api\auth.py                                         84     84     0%
+backend\api\candidates.py                                  310    310     0%
+backend\api\companies.py                                    51     51     0%
+backend\api\graph.py                                        32     32     0%
+backend\api\interview.py                                    36     36     0%
+backend\api\jobs.py                                         99     99     0%
+backend\api\metrics.py                                      50     50     0%
+backend\api\recruiter.py                                    91     91     0%
+backend\api\seed.py                                          9      9     0%
+backend\api\tracker.py                                      77     77     0%
+backend\api\ux.py                                           62     62     0%
+backend\auth\__init__.py                                     0      0   100%
+backend\auth\security.py                                    80     39    51%
+backend\config.py                                           18      0   100%
+backend\database\__init__.py                                 0      0   100%
+backend\database\migration.py                               45     45     0%
+backend\database\models.py                                 246      0   100%
+backend\database\session.py                                 17      8    53%
+backend\demo_data.py                                         9      0   100%
+backend\document\__init__.py                                 0      0   100%
+backend\document\canonical_builder.py                       64      7    89%
+backend\document\parser.py                                 212    152    28%
+backend\document\section_detector.py                        14      0   100%
+backend\evidence\__init__.py                                 0      0   100%
+backend\evidence\provenance.py                              22     22     0%
+backend\main.py                                             45     45     0%
+backend\metrics\__init__.py                                  0      0   100%
+backend\metrics\external_tools.py                           93     93     0%
+backend\metrics\measurements.py                             36     36     0%
+backend\metrics\software_metrics.py                        335     20    94%
+backend\metrics\ux_stats.py                                 85     85     0%
+backend\models\__init__.py                                   0      0   100%
+backend\models\schemas.py                                   66      0   100%
+backend\seed_data.py                                        84     84     0%
+backend\telemetry.py                                        17     17     0%
+ml\embeddings\__init__.py                                    0      0   100%
+ml\embeddings\vector_store.py                               46     19    59%
+ml\evaluation\__init__.py                                    0      0   100%
+ml\evaluation\baselines.py                                  26      2    92%
+ml\evaluation\benchmark.py                                  96      1    99%
+ml\extraction\__init__.py                                    0      0   100%
+ml\extraction\entity_extractor.py                          143     14    90%
+ml\extraction\resume_structure.py                          200     24    88%
+ml\extraction\skill_taxonomy.py                             40      6    85%
+ml\layout\layout_analyzer.py                                11      4    64%
+----------------------------------------------------------------------------
+TOTAL                                                     4187   2288    45%
+======================= 11 passed, 14 warnings in 7.98s =======================
