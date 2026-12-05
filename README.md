@@ -231,8 +231,3 @@ Further reading: [`docs/software_metrics_report.md`](docs/software_metrics_repor
 - Learning-resource links point to official documentation and a GeeksforGeeks search.
 - SQLite is used for simplicity; switch `DATABASE_URL` for a production database.
 
----
-
-## Author
-
-**<Your Name>**: [GitHub](https://github.com/<your-username>) · [LinkedIn](https://linkedin.com/in/<your-profile>)
